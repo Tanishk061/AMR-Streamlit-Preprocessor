@@ -1,0 +1,9 @@
+streamlit>=1.36
+biopython>=1.83
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
+scikit-learn>=1.4
+openpyxl>=3.1
+joblib>=1.3
